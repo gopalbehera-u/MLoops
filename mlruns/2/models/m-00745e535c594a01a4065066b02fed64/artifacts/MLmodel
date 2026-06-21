@@ -1,0 +1,23 @@
+artifact_path: file:c:/Users/beher/OneDrive/Desktop/mloops/mlruns/2/models/m-00745e535c594a01a4065066b02fed64/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-00745e535c594a01a4065066b02fed64
+model_size_bytes: 9533
+model_uuid: m-00745e535c594a01a4065066b02fed64
+prompts: null
+run_id: 466f136b79fd4cefbd418349a8d373af
+utc_time_created: '2026-06-20 05:41:09.613272'

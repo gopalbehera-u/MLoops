@@ -1,0 +1,22 @@
+artifact_path: file:c:/Users/beher/OneDrive/Desktop/mloops/mlruns/3/models/m-607e42d5e59c429b9986494f7229424c/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.5
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.14.0
+model_id: m-607e42d5e59c429b9986494f7229424c
+model_size_bytes: 127335
+model_uuid: m-607e42d5e59c429b9986494f7229424c
+prompts: null
+run_id: 979721bc840f419e9b0c0765f7c44dcc
+utc_time_created: '2026-06-20 06:03:42.780821'
